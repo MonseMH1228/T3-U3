@@ -1,0 +1,9 @@
+.App {
+  text-align: center;
+  padding: 120px;
+  background-image: url(/public/img/design1_image1.jpg);
+  background-size: cover;
+  height: 30vh;
+  color: white;
+}
+

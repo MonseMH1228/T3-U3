@@ -1,0 +1,147 @@
+{
+  "games": {
+    "2021_09_01_1": {
+      "date": "2021-09-01",
+      "time": "09:30",
+      "teams": "U1 and U4",
+      "location": "aj_katzenmaier"
+    },
+    "2021_09_01_2": {
+      "date": "2021-09-01",
+      "time": "13:00",
+      "teams": "U3 and U2",
+      "location": "greenbay"
+    },
+
+    "2021_09_08_1": {
+      "date": "2021-09-08",
+      "time": "09:30",
+      "teams": "U5 and U6",
+      "location": "howard_yeager"
+    },
+    "2021_09_08_2": {
+      "date": "2021-09-08",
+      "time": "13:00",
+      "teams": "U6 and U1",
+      "location": "marjorie_hart"
+    },
+
+    "2021_09_15_1": {
+      "date": "2021-09-15",
+      "time": "09:30",
+      "teams": "U2 and U4",
+      "location": "north"
+    },
+    "2021_09_15_2": {
+      "date": "2021-09-15",
+      "time": "13:00",
+      "teams": "U3 and U5",
+      "location": "aj_katzenmaier"
+    },
+
+    "2021_09_22_1": {
+      "date": "2021-09-22",
+      "time": "09:30",
+      "teams": "U1 and U3",
+      "location": "south"
+    },
+    "2021_09_22_2": {
+      "date": "2021-09-22",
+      "time": "13:00",
+      "teams": "U2 and U6",
+      "location": "howard_yeager"
+    },
+
+    "2021_09_29_1": {
+      "date": "2021-09-29",
+      "time": "09:30",
+      "teams": "U4 and U5",
+      "location": "greenbay"
+    },
+
+    "2021_10_06_1": {
+      "date": "2021-10-06",
+      "time": "09:30",
+      "teams": "U2 and U5",
+      "location": "marjorie_hart"
+    },
+    "2021_10_06_2": {
+      "date": "2021-10-06",
+      "time": "13:00",
+      "teams": "U1 and U6",
+      "location": "south"
+    },
+
+    "2021_10_13_1": {
+      "date": "2021-10-13",
+      "time": "09:30",
+      "teams": "U3 and U4",
+      "location": "howard_yeager"
+    },
+    "2021_10_13_2": {
+      "date": "2021-10-13",
+      "time": "13:00",
+      "teams": "U5 and U1",
+      "location": "greenbay"
+    },
+
+    "2021_10_20_1": {
+      "date": "2021-10-20",
+      "time": "09:30",
+      "teams": "U6 and U3",
+      "location": "north"
+    },
+    "2021_10_20_2": {
+      "date": "2021-10-20",
+      "time": "13:00",
+      "teams": "U2 and U4",
+      "location": "marjorie_hart"
+    },
+
+    "2021_10_27_1": {
+      "date": "2021-10-27",
+      "time": "09:30",
+      "teams": "U3 and U1",
+      "location": "aj_katzenmaier"
+    },
+    "2021_10_27_2": {
+      "date": "2021-10-27",
+      "time": "13:00",
+      "teams": "U5 and U6",
+      "location": "howard_yeager"
+    }
+  },
+
+  "locations": {
+    "aj_katzenmaier": {
+      "name": "AJ Katzenmaier Elementary",
+      "address": "24 W. Walton St., Chicago, IL 60610",
+      "map": "https://maps.app.goo.gl/A35XKdHQJFMNU2Hm7" 
+    },
+    "greenbay": {
+      "name": "Greenbay Elementary",
+      "address": "1734 N. Orleans St., Chicago, IL 60614",
+      "map": "https://maps.app.goo.gl/Foxxd6jsmYpP6RdC8"
+    },
+    "howard_yeager": {
+      "name": "Howard A Yeager Elementary",
+      "address": "2245 N. Southport Ave., Chicago, IL 60614",
+      "map": "https://maps.app.goo.gl/5ZNc4qaFNnPV9LaH7"
+    },
+    "marjorie_hart": {
+      "name": "Marjorie P Hart Elementary",
+      "address": "2625 N. Orchard St., Chicago, IL 60614",
+      "map": "https://maps.app.goo.gl/EeeAnZ1ETB2UrU6o9"
+    },
+    "north": {
+      "name": "North Elementary",
+      "address": "1409 N. Ogden Ave., Chicago, IL 60610",
+      "mpa": "https://maps.app.goo.gl/kcpnk2XPwFh8Voqb8"
+    },
+    "south": {
+      "name": "South Elementary",
+      "address": "2101 N. Fremont St., Chicago, IL 60614",
+      "map": "https://maps.app.goo.gl/WajuH2ytqUrQsvAk6"
+    }
+  }
+}
